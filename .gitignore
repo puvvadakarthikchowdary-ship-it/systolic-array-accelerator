@@ -1,0 +1,31 @@
+# Vivado generated files — do NOT commit these
+*.jou
+*.log
+*.str
+*.xpr
+*.xsa
+*.bit
+*.ltx
+*.mmi
+
+# Vivado project cache and runs (very large)
+.Xil/
+*/project_1.cache/
+*/project_1.runs/
+*/project_1.hw/
+*/project_1.ip_user_files/
+*/project_1.sim/
+*/project_1.gen/
+*/.srcs/
+
+# Simulation output
+*.vcd
+*.wdb
+*.pb
+webtalk*.xml
+webtalk_pa.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
